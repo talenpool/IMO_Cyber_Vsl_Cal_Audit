@@ -144,22 +144,11 @@ with col_chart:
   fig = go.Figure()
   fig.add_trace(go.Scatterpolar(
   r=domain_summary["Maturity Score (0-3)"],
-  theta=["1. Vessel Call SaaS (IT)", "2. Shipboard IT/OT", "3. Continuity & SMS"],
-  fill='toself',
-  name='Current Maturity'
-  ))
+  theta=["1. Vessel Call SaaS (IT)", "2. Shipboard IT/OT", "3. Continuity & SMS"], fill='toself', name='Current Maturity'))
   fig.add_trace(go.Scatterpolar(
   r=[2.5, 2.5, 2.5],
-  theta=["1. Vessel Call SaaS (IT)", "2. Shipboard IT/OT", "3. Continuity & SMS"],
-  fill='none',
-  line=dict(dash='dash', color='green'),
-  name='Audit Pass Baseline (2.5)'
-  ))
-  fig.update_layout(
-  polar=dict(radialaxis=dict(visible=True, range=[0, 3])),
-  title="IMO & Maritime Cyber Domain Maturity Profile",
-  height=350
-  )
+  theta=["1. Vessel Call SaaS (IT)", "2. Shipboard IT/OT", "3. Continuity & SMS"], fill='none', line=dict(dash='dash', color='green'), name='Audit Pass Baseline (2.5)'))
+  fig.update_layout(polar=dict(radialaxis=dict(visible=True, range=[0, 3])), title="IMO & Maritime Cyber Domain Maturity Profile", height=350)
   st.plotly_chart(fig, use_container_width=True)
 with col_filter:
   st.subheader("Filter Audit Specification")
