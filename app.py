@@ -156,7 +156,7 @@ with col_filter:
   only_gaps = st.checkbox("Show Only Critical Gaps (Score ≤ 1)")
   st.info("💡 Advisory Note: Click any control below to inspect the Maritime Operational Context, Technical Audit Verification Steps, and Board KRI Metric.")
 
---- DETAILED EXPANDABLE CONTROL CARDS ---
+# --- DETAILED EXPANDABLE CONTROL CARDS ---
 
 filtered_df = df_controls.copy()
 if selected_domain != "All Domains":
